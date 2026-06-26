@@ -47,4 +47,8 @@ This project demonstrates how NumPy can be used to analyze student marks efficie
 
 ## Author
 
-Atharva Patil
+## Author
+
+**Atharva Patil**
+
+Aspiring Data Scientist | Python | NumPy | Pandas
